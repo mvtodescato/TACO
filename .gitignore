@@ -1,0 +1,14 @@
+__pycache__
+cache/
+caches/
+results/
+logits/
+*.pt
+*.zip
+
+# add standard Python ignores
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+venv/

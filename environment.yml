@@ -1,0 +1,35 @@
+name: taco_env
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10.20
+  - cuda-toolkit=11.8.0
+  - faiss-gpu=1.7.3
+  - cupy=13.6.0
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - tqdm
+  - pip
+
+  - pip:
+      - setuptools<=80.10.2 
+      - scikit-learn
+      - scipy
+      - numpy==1.22.4
+      - --extra-index-url https://pypi.org/simple
+      - git+https://github.com/openai/CLIP.git
+      - huggingface_hub==1.10.1
+      - git+https://github.com/ooddb/OODDB.git@78c4a22c989d00490854a3884df334ff70170764
+      - pandas
+      - pillow==12.1.1
+      - tokenizers==0.22.2
+      - transformers==5.5.3
+      - torchfile
+      - open_clip_torch==3.3.0
+      - gdown
+      - -e ./ood_utils

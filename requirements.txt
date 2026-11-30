@@ -1,0 +1,9 @@
+torchfile
+gdown
+pandas
+scipy
+scikit-learn
+open_clip_torch
+git+https://github.com/openai/CLIP.git
+transformers
+git+https://github.com/ooddb/OODDB.git@78c4a22c989d00490854a3884df334ff70170764

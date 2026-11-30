@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ood-utils"
+version = "0.1.1"
+description = "Shared OOD metric utilities"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "scikit-learn",
+]
+
+[tool.setuptools]
+packages = ["ood_utils"]
+
+[tool.setuptools.package-dir]
+ood_utils = "."

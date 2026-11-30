@@ -1,0 +1,19 @@
+oil well
+overpass
+railway
+basketball court
+river
+wastewater treatment plant
+christmas tree farm
+sparse residential
+chaparral
+solar panel
+parking lot
+airplane
+golf course
+bridge
+freeway
+transformer station
+mobile home park
+nursing home
+beach

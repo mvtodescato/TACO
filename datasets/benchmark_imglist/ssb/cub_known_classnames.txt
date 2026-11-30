@@ -1,0 +1,100 @@
+Black footed Albatross
+Least Auklet
+Rhinoceros Auklet
+Red winged Blackbird
+Yellow headed Blackbird
+Bobolink
+Painted Bunting
+Spotted Catbird
+Gray Catbird
+Yellow breasted Chat
+Red faced Cormorant
+Shiny Cowbird
+Brown Creeper
+American Crow
+Black billed Cuckoo
+Mangrove Cuckoo
+Purple Finch
+Least Flycatcher
+Olive sided Flycatcher
+Scissor tailed Flycatcher
+Yellow bellied Flycatcher
+Frigatebird
+Northern Fulmar
+Boat tailed Grackle
+Horned Grebe
+Pied billed Grebe
+Blue Grosbeak
+Pine Grosbeak
+Rose breasted Grosbeak
+Herring Gull
+Slaty backed Gull
+Ruby throated Hummingbird
+Green Violetear
+Long tailed Jaeger
+Blue Jay
+Green Jay
+Tropical Kingbird
+Gray Kingbird
+Green Kingfisher
+Pied Kingfisher
+Ringed Kingfisher
+White breasted Kingfisher
+Horned Lark
+Western Meadowlark
+Hooded Merganser
+Red breasted Merganser
+Nighthawk
+White breasted Nuthatch
+Baltimore Oriole
+Hooded Oriole
+Scott Oriole
+Ovenbird
+Brown Pelican
+Common Raven
+Great Grey Shrike
+Clay colored Sparrow
+Fox Sparrow
+Harris Sparrow
+Le Conte Sparrow
+Lincoln Sparrow
+Savannah Sparrow
+Tree Sparrow
+White crowned Sparrow
+Cape Glossy Starling
+Bank Swallow
+Barn Swallow
+Cliff Swallow
+Tree Swallow
+Black Tern
+Common Tern
+Elegant Tern
+Least Tern
+Green tailed Towhee
+Sage Thrasher
+Black capped Vireo
+Warbling Vireo
+Bay breasted Warbler
+Black and white Warbler
+Canada Warbler
+Cape May Warbler
+Cerulean Warbler
+Hooded Warbler
+Kentucky Warbler
+Magnolia Warbler
+Nashville Warbler
+Orange crowned Warbler
+Pine Warbler
+Prothonotary Warbler
+Swainson Warbler
+Tennessee Warbler
+Wilson Warbler
+Bohemian Waxwing
+American Three toed Woodpecker
+Red cockaded Woodpecker
+Red headed Woodpecker
+Cactus Wren
+Marsh Wren
+Rock Wren
+Winter Wren
+Common Yellowthroat
