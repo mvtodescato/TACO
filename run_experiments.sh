@@ -39,7 +39,7 @@ CUPL_FOLDER=""                   # leave empty to use basic prompt templates, or
 # --- run_from_logits.py specific ---
 CLASSIFIER="zlap"                # zlap | inmap_only | inmap_zlap | transclip
 # TACO parameters:
-if DATASET == "imagenet1k"
+if [ "$DATASET" = "imagenet1k" ]
 then
     LAMBDA_RATIO=0.1
     OMEGA=1000
