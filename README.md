@@ -225,7 +225,15 @@ NOTE: make sure that the order of the samples in the saved logit files matches t
 If you use our work, please cite:
 
 ```bibtex
-TODO
+@misc{todescato2026transductiveframeworkboostingzeroshot,
+      title={A transductive framework for boosting zero-shot out-of-distribution detection},
+      author={Matheus V. Todescato and Galadrielle Humblot-Renaux and Thomas B. Moeslund and Joel L. Carbonera},
+      year={2026},
+      eprint={2612.02323},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.02323},
+}
 ```
 
 ## ✉️ Contact
