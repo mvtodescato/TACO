@@ -1,5 +1,5 @@
 # TACO - Transductive Anchor-based CLIP for OOD detection
-This is the official code-base for the paper "A transductive framework for boosting zero-shot out-of-distribution detection".
+This is the official code-base for the paper "A transductive framework for boosting zero-shot out-of-distribution detection" ([arXiv](https://arxiv.org/abs/2612.02323)).
 
 ### Overview of TACO
 
